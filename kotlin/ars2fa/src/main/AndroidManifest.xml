@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 버튼을 누르면 바로 발신합니다. 거부되면 다이얼러가 열립니다. -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <!-- CALL_PHONE 때문에 전화 기능이 없는 기기가 스토어에서 걸러지지 않도록 -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+    </queries>
+
+    <application>
+        <!-- 짧은 인증 화면이라 회전·다크모드 전환 때 다시 만들지 않습니다(진행 중인 인증 유지). -->
+        <activity
+            android:name="com.baro.ars2fa.LoginArsActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|layoutDirection|locale"
+            android:exported="false"
+            android:theme="@android:style/Theme.Material.Light.DarkActionBar" />
+    </application>
+</manifest>
