@@ -2,6 +2,9 @@
 
 한국의 ARS(자동응답시스템) 인증을 위한 Flutter 패키지입니다.
 
+> **네이티브 Android(Kotlin·Java) 앱인가요?** Flutter 없이 쓰는 Android SDK가 [`kotlin/`](kotlin/) 폴더에 있습니다.
+> 설치·사용법은 [kotlin/README.md](kotlin/README.md), 예제 앱은 [kotlin/sample](kotlin/sample)을 참고하세요.
+
 ## 🆕 v1.2.0 업데이트 (2026-03)
 
 - **📱 로컬 HTML 전환**: 약관/개인정보처리방침을 네트워크에서 로컬 assets으로 변경
